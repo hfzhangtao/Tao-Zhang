@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dr. Your Name - Academic Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">Dr. Your Name</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#cv">CV</a></li>
+                <li class="nav-item"><a class="nav-link" href="#publications">Publications</a></li>
+                <li class="nav-item"><a class="nav-link" href="#research">Research</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container mt-5" id="home">
+    <div class="row">
+        <div class="col-md-4">
+            <img src="your-photo.jpg" class="img-fluid rounded-circle" alt="Your Photo">
+        </div>
+        <div class="col-md-8">
+            <h1>Welcome!</h1>
+            <p>I am Dr. Your Name, an Assistant Professor in the Department of XYZ at ABC University. My research focuses on ...</p>
+        </div>
+    </div>
+</div>
+
+<hr id="cv">
+<div class="container mt-5">
+    <h2>Curriculum Vitae</h2>
+    <p><a href="cv.pdf" target="_blank">Download my CV (PDF)</a></p>
+    <ul>
+        <li>Education: PhD in ..., University ..., Year</li>
+        <li>Current Position: Assistant Professor, ABC University</li>
+        <li>Previous Positions: ...</li>
+        <!-- Add more entries as needed -->
+    </ul>
+</div>
+
+<hr id="publications">
+<div class="container mt-5">
+    <h2>Selected Publications</h2>
+    <ul>
+        <li>Author, A. (Year). Title of paper. <em>Journal Name</em>. <a href="#">[PDF]</a></li>
+        <li>Author, B. (Year). Title of paper. <em>Conference Name</em>. <a href="#">[PDF]</a></li>
+        <!-- Add more entries as needed -->
+    </ul>
+</div>
+
+<hr id="research">
+<div class="container mt-5">
+    <h2>Research</h2>
+    <p>My research interests include ...</p>
+    <ul>
+        <li>Project 1: Description...</li>
+        <li>Project 2: Description...</li>
+        <!-- Add more entries as needed -->
+    </ul>
+</div>
+
+<hr id="contact">
+<div class="container mt-5">
+    <h2>Contact</h2>
+    <p>Email: your.email@university.edu</p>
+    <p>Office: Building, Room</p>
+    <p>Twitter: <a href="https://twitter.com/yourhandle">@yourhandle</a></p>
+    <!-- Add more contact info as needed -->
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
